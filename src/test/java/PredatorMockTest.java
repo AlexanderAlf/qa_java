@@ -1,8 +1,10 @@
-package com.example;
-
-import static org.mockito.Mockito.*;
+import com.example.Predator;
 import org.junit.jupiter.api.Test;
+
 import java.util.List;
+
+import static org.mockito.Mockito.mock;
+import static org.mockito.Mockito.when;
 
 public class PredatorMockTest {
 

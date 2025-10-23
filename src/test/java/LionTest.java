@@ -1,18 +1,14 @@
-package com.example;
-
-//import java.com.example.Feline;
-
-//import org.junit.jupiter.api.Test;
-import org.junit.Test;
-//import org.mockito.Mockito;
-import src.main.java.com.example.Feline;
-import src.main.java.com.example.Lion;
+import com.example.Feline;
+import com.example.Lion;
+import org.junit.jupiter.api.Test;
+import org.mockito.Mockito;
 
 import java.util.List;
 
-import static org.junit.Assert.*;
-//import static org.junit.jupiter.api.Assertions.*;
-import static org.testng.AssertJUnit.assertTrue;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+import static org.junit.jupiter.api.Assertions.assertThrows;
 
 public class LionTest {
 

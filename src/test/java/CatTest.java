@@ -1,19 +1,17 @@
-package com.example;
-//import com.example.Feline;
-
+import com.example.Cat;
+import com.example.Feline;
 import org.junit.jupiter.api.Test;
 import org.mockito.Mockito;
-import src.main.java.com.example.Cat;
 
 import java.util.List;
 
-import static org.junit.jupiter.api.Assertions.*;
+import static org.junit.jupiter.api.Assertions.assertEquals;
 
 public class CatTest {
 
     @Test
     public void testGetSound() {
-        src.main.java.com.example.Feline feline = Mockito.mock(src.main.java.com.example.Feline.class);
+        Feline feline = Mockito.mock(Feline.class);
         Cat cat = new Cat(feline);
 
         assertEquals("Мяу", cat.getSound());
@@ -21,7 +19,7 @@ public class CatTest {
 
     @Test
     public void testGetFood() throws Exception {
-        src.main.java.com.example.Feline feline = Mockito.mock(src.main.java.com.example.Feline.class);
+        Feline feline = Mockito.mock(Feline.class);
         Mockito.when(feline.eatMeat()).thenReturn(List.of("Животные", "Птицы", "Рыба"));
 
         Cat cat = new Cat(feline);
